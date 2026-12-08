@@ -128,6 +128,7 @@ const websiteStructuredData = {
       <nav aria-label="主要導覽">
         <a href="#about">關於我們</a>
         <a href="#reading">怎麼閱讀</a>
+        <a href="#worksheets">社員學習單</a>
         <a href="#approach">怎麼相遇</a>
         <a href="/resources/">AI 共作計畫</a>
         <a href="#join">加入對話</a>
@@ -180,6 +181,22 @@ const websiteStructuredData = {
               <p>{item.detail}</p>
             </article>
           ))}
+        </div>
+      </section>
+
+      <section id="worksheets" class="section statement worksheet-section" aria-labelledby="worksheets-title">
+        <p class="section-label">社員學習單</p>
+        <div class="section-content">
+          <h2 id="worksheets-title">認識自己的小遊戲</h2>
+          <div class="statement-copy">
+            <p>從日常經驗裡，讓自己的特質慢慢顯影。透過觀察能量流動、蒐集日常證據、做一個微實驗，以及借用工具與排除法，練習說出現在的自己。</p>
+            <p>一份說明加上四個關卡，每關一頁。可以列印手寫，帶著它過一週，邊做邊記，也可以和社員一起交流。</p>
+          </div>
+          <p class="activity-status worksheet-meta">PDF · 5 頁 · 255 KB · 更新於 2026-12-08</p>
+          <div class="intro-actions">
+            <a class="button" href="/downloads/hengqu-self-discovery-worksheet.pdf" target="_blank" rel="noopener noreferrer">開啟學習單 PDF ↗</a>
+            <a class="text-link" href="/downloads/hengqu-self-discovery-worksheet.pdf" download>下載學習單</a>
+          </div>
         </div>
       </section>
 
@@ -330,6 +347,8 @@ const websiteStructuredData = {
   .reading-card:first-child { border-left: 0; padding-left: 0; }
   .reading-card h3 { font-size: 2rem; font-weight: 500; margin: 28px 0 16px; }
   .question { font-size: 1.12rem; line-height: 1.65; min-height: 100px; }
+  .worksheet-section { border-bottom: 1px solid #d8d5cc; }
+  .worksheet-meta { margin-top: 24px; }
   .encounters { border-bottom: 1px solid #d8d5cc; }
   .encounter-grid { border-top: 1px solid #d8d5cc; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .encounter-item { border-left: 1px solid #d8d5cc; padding: 30px 32px 6px; }
